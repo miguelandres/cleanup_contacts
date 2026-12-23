@@ -27,7 +27,7 @@
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "globals": "^17.15.0",
     "jest": "^30.5.2",
