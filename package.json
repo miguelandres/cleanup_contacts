@@ -23,7 +23,7 @@
     "@google/clasp": "^3.4.1",
     "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-node-resolve": "^16.1.0",
-    "@types/google-apps-script": "^2.0.18",
+    "@types/google-apps-script": "^2.0.19",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
